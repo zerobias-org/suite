@@ -1,0 +1,19 @@
+id: 9492d84d-285a-4763-93b6-92166e0d4aa8
+name: National Integrated Accreditation for Healthcare Organizations (NIAHO)
+description: >-
+  DNV's hospital accreditation program, recognized by CMS. Its requirements are
+  built on the CMS Conditions of Participation and the ISO 9001 quality
+  management system.
+imageUrl: https://cdn.auditmation.io/logos/dnv-niaho.png
+logo: https://cdn.auditmation.io/logos/dnv-niaho.png
+code: niaho
+type: suite
+ownerId: 00000000-0000-0000-0000-000000000000
+vendorCode: dnv
+vendorId: 8934e0f9-2f90-498c-bd36-194e5541d286
+status: active
+url: https://www.dnv.us/services/niaho-accreditation-for-hospitals2/
+tags: []
+aliases:
+  - NIAHO
+  - DNV NIAHO

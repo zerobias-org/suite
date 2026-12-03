@@ -1,0 +1,21 @@
+{
+  "name": "@zerobias-org/suite-dnv-niaho",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "name": "@zerobias-org/suite-dnv-niaho",
+      "version": "1.0.0",
+      "license": "ISC",
+      "dependencies": {
+        "@zerobias-org/vendor-dnv": "*"
+      }
+    },
+    "node_modules/@zerobias-org/vendor-dnv": {
+      "version": "1.0.0",
+      "integrity": "sha512-TejhehNP3m04Zdk+Rqg3cl8RwvOsGwx48Hdy6AF1eflvljGjVUdtgkELUzuoyXmcSfEDGJTZzn4vWZvo6476pw==",
+      "license": "ISC"
+    }
+  }
+}
