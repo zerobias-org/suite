@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   gate:
-    uses: zerobias-org/devops/.github/workflows/zbb-gate-reusable.yml@main
+    uses: zerobias-org/devops/.github/workflows/zbb-gate-reusable.yml@task/task-61
     with:
       publish-input: suite
     secrets: inherit
