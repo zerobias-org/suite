@@ -19,4 +19,5 @@ jobs:
     uses: zerobias-org/devops/.github/workflows/zbb-gate-reusable.yml@task/task-61
     with:
       publish-input: suite
+      zbb-version: task-62
     secrets: inherit

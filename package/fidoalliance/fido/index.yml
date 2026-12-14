@@ -16,3 +16,4 @@ vendorCode: fidoalliance
 tags: []
 environment: qa
 hostname: https://api.qa.crunch.zerobias.com:443
+# task-61 gate test
