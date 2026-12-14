@@ -26,3 +26,4 @@ Suite package for **Personal Data Protection Law No. 25,326 (Argentina)** in the
 | npm | `@zerobias-org/suite-ar-ppl` |
 | Package code | `ar.ppl` |
 | Files | `index.yml` (suite metadata) |
+

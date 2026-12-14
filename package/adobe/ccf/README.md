@@ -25,3 +25,4 @@ Suite package for **Adobe Common Controls Framework (CCF)** in the ZeroBias cata
 | npm | `@zerobias-org/suite-adobe-ccf` |
 | Package code | `adobe.ccf` |
 | Files | `index.yml` (suite metadata), `logo.svg` |
+

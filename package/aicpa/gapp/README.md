@@ -31,3 +31,4 @@ Suite package for **Generally Accepted Privacy Principles (GAPP)** in the ZeroBi
 | npm | `@zerobias-org/suite-aicpa-gapp` |
 | Package code | `aicpa.gapp` |
 | Files | `index.yml` (suite metadata) |
+

@@ -31,3 +31,4 @@ Suite package for **Protection of Personal Data - MEN-2018-147-APN-PTE** in the 
 | npm | `@zerobias-org/suite-ar-men_2018_147_apn_pte` |
 | Package code | `ar.men_2018_147_apn_pte` |
 | Files | `index.yml` (suite metadata) |
+

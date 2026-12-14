@@ -26,3 +26,4 @@ Suite package for **Australian Privacy Principles** in the ZeroBias catalog. The
 | npm | `@zerobias-org/suite-au-privacy_principles` |
 | Package code | `au.privacy_principles` |
 | Files | `index.yml` (suite metadata) |
+

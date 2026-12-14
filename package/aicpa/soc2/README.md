@@ -25,3 +25,4 @@ Suite package for **SOC 2** in the ZeroBias catalog. SOC 2 is a report on contro
 | npm | `@zerobias-org/suite-aicpa-soc2` |
 | Package code | `aicpa.soc2` |
 | Files | `index.yml` (suite metadata), `logo.svg` |
+

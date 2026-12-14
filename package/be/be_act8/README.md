@@ -30,3 +30,4 @@ Suite package for **Act of 8 December 1992** in the ZeroBias catalog. This was B
 | npm | `@zerobias-org/suite-be-be_act8` |
 | Package code | `be.be_act8` |
 | Files | `index.yml` (suite metadata) |
+

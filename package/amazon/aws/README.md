@@ -27,3 +27,4 @@ Suite package for **AWS** in the ZeroBias catalog. Amazon Web Services (AWS) is 
 | npm | `@zerobias-org/suite-amazon-aws` |
 | Package code | `amazon.aws` |
 | Files | `index.yml` (suite metadata), `logo.svg` |
+

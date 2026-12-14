@@ -26,3 +26,4 @@ Suite package for **Australian Government Information Security Manual (ISM)** in
 | npm | `@zerobias-org/suite-au-ism` |
 | Package code | `au.ism` |
 | Files | `index.yml` (suite metadata) |
+

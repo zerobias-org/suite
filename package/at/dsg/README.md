@@ -29,3 +29,4 @@ Suite package for **Federal Act concerning the Protection of Personal Data (DSG 
 | npm | `@zerobias-org/suite-at-dsg` |
 | Package code | `at.dsg` |
 | Files | `index.yml` (suite metadata) |
+

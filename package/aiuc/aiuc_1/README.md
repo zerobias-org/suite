@@ -27,3 +27,4 @@ Suite package for **AIUC-1 AI Agent Standard** in the ZeroBias catalog. AIUC-1 i
 | npm | `@zerobias-org/suite-aiuc-aiuc_1` |
 | Package code | `aiuc.aiuc_1` |
 | Files | `index.yml` (suite metadata), `logo.svg` |
+

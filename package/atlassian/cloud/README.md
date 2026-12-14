@@ -28,3 +28,4 @@ Suite package for **Atlassian Cloud** in the ZeroBias catalog. Atlassian Cloud i
 | npm | `@zerobias-org/suite-atlassian-cloud` |
 | Package code | `atlassian.cloud` |
 | Files | `index.yml` (suite metadata), `logo.svg` |
+

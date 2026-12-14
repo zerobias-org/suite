@@ -28,3 +28,4 @@ Suite package for **Avigilon Alta** in the ZeroBias catalog. Avigilon Alta is Av
 | npm | `@zerobias-org/suite-avigilon-alta` |
 | Package code | `avigilon.alta` |
 | Files | `index.yml` (suite metadata), `logo.svg` |
+

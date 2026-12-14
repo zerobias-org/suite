@@ -30,3 +30,4 @@ Suite package for **Data Protection Law No. 1 of 2007** in the ZeroBias catalog.
 | npm | `@zerobias-org/suite-ae-dpl` |
 | Package code | `ae.dpl` |
 | Files | `index.yml` (suite metadata) |
+

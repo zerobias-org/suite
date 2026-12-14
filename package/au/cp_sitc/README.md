@@ -26,3 +26,4 @@ Suite package for **Code of Practice: Securing the Internet of Things for Consum
 | npm | `@zerobias-org/suite-au-cp_sitc` |
 | Package code | `au.cp_sitc` |
 | Files | `index.yml` (suite metadata) |
+

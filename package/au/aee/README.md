@@ -26,3 +26,4 @@ Suite package for **Australia Essential Eight** in the ZeroBias catalog. The Ess
 | npm | `@zerobias-org/suite-au-aee` |
 | Package code | `au.aee` |
 | Files | `index.yml` (suite metadata) |
+

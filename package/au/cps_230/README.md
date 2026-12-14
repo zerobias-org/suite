@@ -24,3 +24,4 @@ Suite package for **Prudential Standard CPS 230 Operational Risk Management** in
 | npm | `@zerobias-org/suite-au-cps_230` |
 | Package code | `au.cps_230` |
 | Files | `index.yml` (suite metadata) |
+

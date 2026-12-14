@@ -27,3 +27,4 @@ Suite package for **Prudential Standard CPS 234 Information Security** in the Ze
 | npm | `@zerobias-org/suite-au-cps_234` |
 | Package code | `au.cps_234` |
 | Files | `index.yml` (suite metadata) |
+

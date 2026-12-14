@@ -25,3 +25,4 @@ Suite package for **Privacy Act 1988 (Australia)** in the ZeroBias catalog. The 
 | npm | `@zerobias-org/suite-au-pa` |
 | Package code | `au.pa` |
 | Files | `index.yml` (suite metadata) |
+

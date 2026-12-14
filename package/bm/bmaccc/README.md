@@ -26,3 +26,4 @@ Suite package for **Bermuda Monetary Authority Insurance Sector Operational Cybe
 | npm | `@zerobias-org/suite-bm-bmaccc` |
 | Package code | `bm.bmaccc` |
 | Files | `index.yml` (suite metadata) |
+
