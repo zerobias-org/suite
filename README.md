@@ -9,8 +9,8 @@ Under the [zerobias-org/suite](https://github.com/zerobias-org/suite) repo, clic
 * Make sure the `Copy the main branch only` is unchecked, this is important
 * Click the `Create Fork` button
 
-Once you have forked the repository change, your working environment to the `dev` branch.
-* Any PRs made against the `zerobias-org/suite` repo should be agaisnt it's dev branch or they will be rejected.
+Once you have forked the repository, create your working branch from the `main` branch.
+* Any PRs made against the `zerobias-org/suite` repo should be against its `main` branch.
 
 ## NPM Packages authentication
 **ZB_TOKEN**

@@ -2,7 +2,7 @@
 name: create-suite
 description: >-
   Create a new suite package and take it through the content SDLC. A
-  catalog suite (the default) goes scaffold → gradle gate → PR to dev. An
+  catalog suite (the default) goes scaffold → gradle gate → PR. An
   org-only suite (zerobias.orgId set, privately owned by one org) goes
   scaffold → gate → publishOrg + org load → user verifies the org artifact.
   USE THIS when the user says "add suite X", "I need a suite for Y",
@@ -33,12 +33,12 @@ every row it loads is privately owned by that org. For this suite:
 ```
 Phase 0 prerequisites (hard gate — /prerequisites must report READY)
 Phase 1 resolve + existence check (suite AND its vendor)
-Phase 2 branch (from dev)
+Phase 2 branch (from the merge target)
 Phase 3 scaffold + author content   ← orgId ONLY for an org-only suite
 Phase 4 gate                        ← git add BEFORE gating
 Phase 5 publishOrg + org load       ← org-only suite only
 Phase 6 user verifies org artifact  ← org-only suite only; 🙋 sign-off
-Phase 7 PR --base dev               ← catalog suite
+Phase 7 PR to the merge target      ← catalog suite
 ```
 
 **Suite-vs-no-suite (author's judgment, verify before authoring).** A
@@ -124,13 +124,13 @@ raw HTTP calls if it's missing; stop and have it installed instead.
 
 ## Phase 2 — branch first (never commit on main)
 
+`<mergeTarget>` is the branch this work goes into: the ZeroBias task's
+`customFields.mergeTarget`, or `main` when there is no task or it is empty.
+
 ```bash
 git fetch origin
-git switch -c feat/suite-<vendorCode>-<suiteCode> origin/dev
+git switch -c feat/suite-<vendorCode>-<suiteCode> origin/<mergeTarget>
 ```
-
-Content PRs target **`dev`** (org convention: local → org → PR to dev →
-promotion toward main), so the branch is cut from `origin/dev`.
 
 ## Phase 3 — scaffold + author
 
@@ -378,7 +378,7 @@ catalog later is a promotion (dataloader `docs/STABLE_IDS.md`,
 "Promotion"), not deleting `orgId` — confirm with the user and platform
 before doing it.
 
-## Phase 7 — PR to dev (catalog suite)
+## Phase 7 — PR to the merge target (catalog suite)
 
 1. Confirm `package.json` has **no** `zerobias.orgId` and the committed
    `gate-stamp.json` is valid
@@ -391,10 +391,10 @@ git commit -m "feat(<vendorCode>-<suiteCode>): add <Suite Name> suite package"
 git push -u origin feat/suite-<vendorCode>-<suiteCode>
 ```
 
-3. PR against **dev**:
+3. PR against `<mergeTarget>` (see Phase 2):
 
 ```bash
-gh pr create --base dev \
+gh pr create --base <mergeTarget> \
   --title "feat(<vendorCode>-<suiteCode>): add <Suite Name> suite" \
   --body "…summary, validation checklist (gate ✓, gate-stamp committed ✓,
           no zerobias.orgId ✓), and anything needing SME review
